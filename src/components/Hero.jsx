@@ -1,30 +1,42 @@
 import logo from "../assets/logo.png";
+import heroBg from "../assets/fondo.png";
 
 export default function Hero() {
   return (
     <section
       id="inicio"
-      className="min-h-screen flex items-center justify-center bg-gradient-to-br from-emerald-600 to-emerald-800 text-white pt-24"
+      className="relative min-h-screen flex items-center justify-center pt-24"
     >
-      <div className="max-w-4xl text-center px-6">
-        
+      {/* Imagen de fondo */}
+      <div
+        className="absolute inset-0 bg-cover bg-center"
+        style={{ backgroundImage: `url(${heroBg})` }}
+      ></div>
+
+      {/* Capa oscura (overlay) */}
+      <div className="absolute inset-0 bg-black/60"></div>
+
+      {/* Contenido */}
+      <div className="relative z-10 max-w-5xl text-center px-6 text-white">
         <img
           src={logo}
           alt="Logo Iglesia"
-          className="mx-auto h-40 mb-6"
+          className="mx-auto h-36 md:h-44 mb-6"
         />
 
-        <h1 className="text-3xl md:text-5xl font-extrabold mb-4">
+        <h1 className="text-3xl md:text-5xl font-extrabold mb-4 leading-tight">
           Iglesia Evangélica <br />
           <span className="text-gold">Soldados de Jesucristo</span>
         </h1>
 
-        <p className="text-lg md:text-xl text-emerald-100 mb-6">
+        <p className="text-lg md:text-xl text-gray-200 mb-6">
           Filial Esmeraldas Central – Ecuador
         </p>
 
-        <p className="italic text-emerald-200 mb-8">
-          “Pelea la buena batalla de la fe” <br /> 1 Timoteo 6:12
+        <p className="italic text-gray-300 max-w-3xl mx-auto mb-8 text-sm md:text-base">
+          “Iglesia Soldados de Jesucristo Ecuador, conformada por militares en
+          servicio activo, pasivo, policías, instituciones uniformadas y
+          hermanos civiles cristianos evangélicos.”
         </p>
 
         <a

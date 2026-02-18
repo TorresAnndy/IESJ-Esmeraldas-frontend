@@ -10,10 +10,8 @@ export default function About() {
         </h2>
 
         <p className="max-w-3xl mx-auto text-lg text-gray-600 mb-10">
-          Somos la <strong>Iglesia Evangélica Soldados de Jesucristo</strong>,
-          filial Esmeraldas Central. Una congregación cristiana dedicada a
-          predicar la Palabra de Dios, fortalecer la fe y servir a nuestra
-          comunidad con amor.
+          Somos la <strong>Iglesia Evangélica Soldados de Jesucristo</strong>
+          filial Esmeraldas Central. conformada por militares en servicio activo, pasivo, policias e instituciones uniformados y hermanos civiles cristianos evangelicos.
         </p>
 
         <div className="grid md:grid-cols-2 gap-8 mt-12">

@@ -17,9 +17,10 @@ export default function Location() {
         <div className="rounded-xl overflow-hidden shadow-lg">
           <iframe
             title="Ubicación Iglesia"
-            src="https://www.google.com/maps?q=Esmeraldas%20Ecuador&output=embed"
+            src="https://www.google.com/maps?q=0.973032,-79.664336&z=17&output=embed"
             className="w-full h-96 border-0"
             loading="lazy"
+            referrerPolicy="no-referrer-when-downgrade"
           ></iframe>
         </div>
       </div>
