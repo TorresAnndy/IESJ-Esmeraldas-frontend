@@ -24,6 +24,7 @@ export default function Navbar() {
           <a href="#nosotros" className="hover:text-gold transition">Nosotros</a>
           <a href="#horarios" className="hover:text-gold transition">Horarios</a>
           <a href="#ubicacion" className="hover:text-gold transition">Ubicación</a>
+          <a href="#eventos" className="hover:text-gold transition">Eventos</a>
         </nav>
       </div>
     </header>
