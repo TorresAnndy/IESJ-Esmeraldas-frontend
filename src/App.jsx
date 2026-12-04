@@ -6,8 +6,13 @@ import Schedule from "./components/Schedule";
 import Location from "./components/Location";
 import Footer from "./components/Footer";
 import FacebookButton from "./components/FacebookButton";
+import AdminDashboard from "./components/AdminDashboard";
 
 export default function App() {
+  if (window.location.pathname.startsWith("/admin")) {
+    return <AdminDashboard />;
+  }
+
   return (
     <>
       <Navbar />
