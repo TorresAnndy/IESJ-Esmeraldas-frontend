@@ -249,7 +249,7 @@ export default function WorshipWeekManager({ token, canEdit, setNotice }) {
       try {
         const [weekResponse, memberResponse] = await Promise.all([
           request("/worship-weeks?per_page=50", token),
-          request("/members?per_page=100&status=active", token),
+          request("/worship-participants", token),
         ]);
         if (!mounted) return;
         const savedWeeks = weekResponse.data || [];
